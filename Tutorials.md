@@ -1,1 +1,1 @@
-[Installation](/team-vigir/flexbe_behavior_engine/wiki/tutorials/Installation)
+[Installation](/team-vigir/flexbe_behavior_engine/wiki/installation)
