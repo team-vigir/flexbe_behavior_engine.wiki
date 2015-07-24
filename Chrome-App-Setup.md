@@ -21,3 +21,5 @@ by clicking _Add Folder_ in the panel _State Library_.
 You may want to add at least the folder inside the _flexbe_states_ package
 containing all the generic states.
 Make sure to add the folder which contains the states, not the ROS package itself (i.e. `... /flexbe_states/src/flexbe_states`).
+
+[Back to Tutorials](/team-vigir/flexbe_behavior_engine/wiki/Tutorials)
