@@ -4,7 +4,7 @@
 
 * Install the _FlexBE Chrome App_:
     * Open your Chrome or Chromium browser and navigate to the extensions page (`chrome://extensions/`)
-    * Drop the provided `FlexBE.crx` file onto the extensions page and confirm installation
+    * Drop the provided `FlexBE.crx` [file](https://github.com/team-vigir/flexbe_behavior_engine/blob/master/FlexBE.crx) onto the extensions page and confirm installation
 
 The _FlexBE Chrome App_ will be launched by a usual ROS launch file like any other user interface and will not require you to open your browser. However, when you have Chrome, Chromium, or another instance of the App open when running , Chrome fails for some reason to close the App when you Ctrl+C.
 
